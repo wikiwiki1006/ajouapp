@@ -1,5 +1,1625 @@
 [
   {
+    "title": "[학부/학사과정] 2026학년도 동계 계절수업 등록 및 수강포기(계절수업 수강료 환불) 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380203&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": true
+  },
+  {
+    "title": "[학부/학사과정] 2026-동계 계절수업 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378731&article.offset=0&articleLimit=50",
+    "date": "2026-11-05",
+    "is_pinned": true
+  },
+  {
+    "title": "[학부] 어학졸업인증(2027년 2월 졸업)을 위한 공인어학 성적 등록 및 제출 안내 (~2027.1.22)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=374473&article.offset=0&articleLimit=50",
+    "date": "2026-08-28",
+    "is_pinned": true
+  },
+  {
+    "title": "[학부/학사과정] ★필독★ 출석(전자출결, 공결, 취업계 등) 관련 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=373746&article.offset=0&articleLimit=50",
+    "date": "2026-08-14",
+    "is_pinned": true
+  },
+  {
+    "title": "[학사] 2026-2학기 휴학/복학 신청 안내 (07.28. 수정)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=370302&article.offset=0&articleLimit=50",
+    "date": "2026-06-15",
+    "is_pinned": true
+  },
+  {
+    "title": "[국가근로] 2026학년도 동계방학 국가근로 일반유형 대체선발 모집 공고",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380264&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제학부] ⭐️ 도쿄 동네를 따라간 음악들 (특강 안내)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380260&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][아주챔프 웹진 발간]아주히든챔피언학생발굴단 13기 발굴 및 선정기업 정보 총집합!!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380253&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "(신청기간 연장!)🖥️ K-디지털트레이닝(반도체) 「AI가속기 회로설계 및 테스트」 훈련생 모집 (~12/3)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380249&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[체육관] 12월 아주대 체육관(실내 경기장) 외부 대관 행사 일정 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380239&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 2027학년도 수시 논술고사로 인한 중앙도서관 임시 휴관 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380238&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[인문대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내 [12.04.(금) 15:00~22:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380237&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "(재안내) 26-2학기 BSM 과목 기말고사 부감독 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380236&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "📢 U-Chance 11월 퀴즈대회 정답 및 기프티콘 당첨자 발표",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380233&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 🎨아트갤러리 기획전시: 아주대학교 미술동아리 AMI & 서예동아리 아묵회 <춘몽 (春夢)>  개막 (11.30 ~ 12.11)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380231&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[사회과학대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내 [12.03.(목) 16:30~21:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380229&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커]「2026 제3회 Dynamic-PBL 교과목 학생 우수사례 콘텐츠 공모전 」수상자 발표",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380218&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[창업지원팀] 2026년에 창업한 아주대 학생을 찾아요! 👀 (~27.01.15)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380217&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[약학대학] 명예의 전당 제막식 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380216&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[총무처] 교내 건물 PM(개인형이동장치) 충전금지",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380215&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[총무팀] 겨울철 캠퍼스 화재 예방 안전관리 유의사항 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380214&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[경영대학] 2026-2학기 기말고사 대학원생 감독 모집(마감)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380196&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 경기도형 창업특화주택(청년형) 입주자 모집 설명회(선착순 50명! 샌드위치 제공)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380191&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부] 2027-1학기 재입학 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380183&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[Remind] [경영대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내 [12.01.(화) 18:00~20:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380176&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026학년도 수업 참여 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380173&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] [오늘마감] 2026학년도 생성형 AI 학습 활용 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380172&article.offset=0&articleLimit=50",
+    "date": "2026-11-30",
+    "is_pinned": false
+  },
+  {
+    "title": "[AI융합교육원]인문/경영 SW융합전공 신청하고 배달의 민족 기프티콘 받자(재공지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380141&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 「치토의 선물 보따리」행사 참여 안내(12.01~12.21)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380123&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 2026학년도 동계방학 진로취업프로그램 사전안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380122&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 2026-동계방학 현장실습 운영일정 안내(★학생 지원신청 ~12.7.(월)까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380116&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "교섭 요구 노동조합 확정 공고",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380115&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "📢 [학생지원팀] 2026학년도 글로벌 ACT.ai 스페인 연수 참가자 모집(~ 12/06(일) 23:59까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380113&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 제23회 캡스톤디자인 경진대회 1차 서면 평가 결과 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380111&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[경영대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내 [12.01.(화) 18:00~20:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380078&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[총무팀] 체육관 APP_BLUE 12월 GX프로그램 신규 등록 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380068&article.offset=0&articleLimit=50",
+    "date": "2026-11-27",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 경기도 AI 인재를 위한 특별 체험 프로그램 「AI인재존 체험형 부스」 사전신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380046&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "오늘밤 심리검사를 54000개 할거야",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380045&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥오늘마감🔥 전자공학과/반도체 추천채용 합격자 토크쇼! (재공지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380044&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[불어권협력센터] 2026학년도 릴레이 세미나(5) 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380019&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎁지금 학생회관 광장!에서 \"국민취업지원제도\" 알아보고 푸짐한 선물도 받아가세요!🥳",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380014&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차] 카카오모빌리티 권순명 이사 특강 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379999&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[대학일자리+센터]✨기발자 양성과정✨ 신규 프로그램 안내☃️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379998&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "(마감 임박) [중앙도서관] 가을 대출 이벤트「가을을 펴다」",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379996&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[Remind] [마중물 AAP.ai]🔥 2026 AJOU HYROX CLASS 참가자 모집!🏋️‍♂️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379992&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "(Google/미국-서니베일, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379985&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산학부대학] 2026학년도 동계 계절수업 <영어2> 증원 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379984&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "(※ 포털 최초 접속 오류 조치방법 안내)(작업완료)[정보시스템팀] 포털 작업 안내 (11/25, 수 18:00~20:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379983&article.offset=0&articleLimit=50",
+    "date": "2026-11-26",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산학부대학] 2026-2학기 교양과목 기말고사 대학원생 감독자 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379963&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[교원팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내 [11.27.(금) 13:00~17:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379961&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산학부대학] 2026-2학기 대학글쓰기 공동시험 대학원생 감독자 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379958&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379956&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥아주대생 취업 치트키 \"추천채용\"으로 선배님은 어떻게 합격했을까? <추천채용 합격자 토크쇼>에서 알아보세요!✏️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379953&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[아주강좌] 제580회 강연 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379952&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎁내일 오전 11시부터🥳 \"국민취업지원제도\" 알아보고, 푸짐한 선물까지 받자!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379948&article.offset=0&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[메이커스페이스] 레이저 가공기 제한이용 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379943&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[AI융합교육원] 2026-2학기 AI리터러시 교과목 기말고사 대학원생 감독 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379941&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "(🔔당일재공지)[메이커스페이스] 11월 메이커데이(Maker Day) 체험 프로그램 안내 📼🎶",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379936&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산대] 26학년도 동계 계절 <영어1,2> 수강신청 대상 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379932&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "당일재공지 / [불어권협력센터] 2026학년도 릴레이 세미나(4) 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379930&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[안내/통신] 광케이블 절체 공사에 따른 교내 유·무선 통신 일시 중단 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379919&article.offset=50&articleLimit=50",
+    "date": "2026-11-25",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [마감임박]🛍️홈쇼핑, 영업, MD 직무 관리자 선배와 함께하는✨선배만남의 날✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379911&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "ABC팔레트를 활용한 '2027-1학기 학생설계 마이크로전공' 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379910&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "2027 사회문제 해결 창업경진대회 with EF Hult Prize 참가팀 모집 🚀",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379909&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학] 2027년 1학기 농림축산식품부 청년창업농장학금 장학생 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379878&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "풀브라이트 미국 유학·연구 장학금 설명회 (오늘 오후 4시-다산관 지하 대강당)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379871&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 📚정대건 작가 초청 북콘서트 현장 접수 안내 (11/25)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379862&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "(리마인드)[학생지원팀]🎙️ 총장님께 딱 한 가지 묻는다면?  ASK 참가자 모집 안내(~11. 25.)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379856&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학](리마인드) 2027년도 해동과학문화재단 해동장학생 모집 공고 (~금일 17시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379854&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎁성호관 1층 로비, 오늘 오후 3시까지! 선물 받고 \"국민취업지원제도\"도 알아보고!🥳",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379845&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[국가근로] 2027학년도 1학기 한국장학재단 국가근로장학금 1차 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379844&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379841&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "(Adobe/미국-산호세, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379839&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.24.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379836&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026학년도 수업 참여 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379833&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026학년도 생성형 AI 학습 활용 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379832&article.offset=50&articleLimit=50",
+    "date": "2026-11-24",
+    "is_pinned": false
+  },
+  {
+    "title": "2026 구세군자선냄비 연말캠페인 자원봉사자 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379825&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 장애학생 도서 택배 서비스(10/6~)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379817&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학](리마인드) 2027년도 해동과학문화재단 해동장학생 모집 공고 (~11월 24일 17시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379814&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎁내일 오전 11시부터🥳 \"국민취업지원제도\" 알아보고, 푸짐한 선물까지 받자!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379812&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[대학일자리+센터]2026학년도 동계방학  토익&스피킹 사관학교☃️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379809&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026-2학기 학습법 컨설팅 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379806&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 📢[오늘마감] 26년 마지막 채용공고분석 특강!(재공지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379794&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "The Ajou Universe Vol. 59",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379792&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] (⚠️25일 오전 10시 마감) \"홈쇼핑\" 취업? 현직자 선배의 이야기를 들어보자! <선배만남의 날>💝",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379791&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[재공지] [마중물 AAP.ai]🔥 2026 AJOU HYROX CLASS 참가자 모집! (선착순 30명) 🏋️‍♂️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379788&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "(최초 접속 오류 조치방법 안내)(작업완료)[정보시스템팀] 포털 작업 안내 (11/25, 수 18:00~20:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379786&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제교육센터] 유학생 서포터즈 2기 모집 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379783&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379770&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "📢 2026 대학원혁신 연구노트 경진대회 안내 (제출기간: 12/1~12/4 17시)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379768&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "풀브라이트 미국 유학·연구 장학금 설명회 (11월 24일 화요일 오후 4시)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379759&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산학부대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내_11.26.(목) 16:00~21:00",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379756&article.offset=50&articleLimit=50",
+    "date": "2026-11-23",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)[창업지원팀] 2026 투자유치 데모데이 신청마감 D-1 (~11.22(일)까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379749&article.offset=50&articleLimit=50",
+    "date": "2026-11-21",
+    "is_pinned": false
+  },
+  {
+    "title": "26년도 제4차 동물실험기초/보수교육 -2026년 12월 3일(목)-온라인교육",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379747&article.offset=50&articleLimit=50",
+    "date": "2026-11-21",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 월간 자소서 12월호 (2026 기초 서류 특강 및 1:1 컨설팅)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379742&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [마감임박]✈️항공사, 🛍️홈쇼핑 재직 중인 졸업생 선배와 함께하는 ✨선배만남의 날 (11월)✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379734&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[아르바이트] 한국행정학회 동계학술대회 행사 지원 인력 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379724&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 국내 💻전자책📱 대출 챌린지 (11.16 ~ 12.14)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379723&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)[창업지원팀]2026 투자유치 데모데이 신청마감 D-2! (~11.22(일) 24:00까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379722&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 2026-동계방학 현장실습 운영일정 안내(★학생 지원신청 ~12.7.(월)까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379720&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[시설팀] 에너지센터 화장실 배기팬 교체공사 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379718&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[불어권협력센터] 2026학년도 릴레이 세미나(4) 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379717&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차]대림대 2026-동계 미래자동차컨소시엄 협력교육 신청 안내(~12/11까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379712&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥실무 기반의 AI 활용 역량! 확 키워볼까?⬆️ <졸특AX 직무역량 진단> 프로그램",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379707&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🥳<샘표식품> 기업탐방 가자! (22일까지 신청 가능✨)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379705&article.offset=50&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "2026학년도 동계방학 생활관(기숙사) 입사신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379702&article.offset=100&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 11월 3주차 이공계인력중개센터 채용 정보",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379696&article.offset=100&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[아르바이트] 11월 28일(토) ~ 11월 29일(일) 제584회 토익 정기시험",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379684&article.offset=100&articleLimit=50",
+    "date": "2026-11-20",
+    "is_pinned": false
+  },
+  {
+    "title": "[경영대학원]2026년 가을음악회 개최",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379666&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.19.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379654&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[학생지원팀]🎙️ 총장님께 딱 한 가지 묻는다면?  ASK 참가자 모집 안내(~11. 25.)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379647&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "26-2학기 BSM 과목 기말고사 부감독 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379644&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "(⭐신청 마감 D-1) [앵커] 제 23회 캡스톤디자인 경진대회 신청 안내 (~11/20 PM 5:30까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379642&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[메이커스페이스] 11월 메이커데이(Maker Day) 체험 프로그램 안내 📼🎶",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379641&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "(이벤트 진행중!) [중앙도서관] 가을 대출 이벤트 「가을을 펴다」",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379639&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥아주대생 취업 치트키 \"추천채용\" 궁금해? 11월 특강으로 알아보세요!✏️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379635&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379630&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026학년도 수업 참여 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379629&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026학년도 생성형 AI 학습 활용 사례 공모전 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379628&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "아주대학교 해외석학초청특강 안내 (로마 사피엔차 대학교 Davide Torri 교수)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379626&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379625&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "(Intel/미국-애리조나, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379623&article.offset=100&articleLimit=50",
+    "date": "2026-11-19",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🛍️홈쇼핑, MD, 영업 선배에게 궁금한거 다 물어봐 ✨선배만남의 날✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379618&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "🖥️ K-디지털트레이닝(반도체) 「AI가속기 회로설계 및 테스트」 훈련생 모집 (~12/3)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379617&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 월간 자소서 12월호 (2026 기초 서류 특강 및 1:1 컨설팅)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379613&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "ABC팔레트를 활용한 '2027-1학기 학생설계 마이크로전공' 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379611&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.18.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379605&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "당일재공지 / [불어권협력센터] 2026학년도 릴레이 세미나(3) 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379601&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🥳식품•화학 관심 있다면? <샘표식품> 기업탐방 절대 놓치지 마! (22일까지 신청 가능✨)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379596&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[리마인드] [총무팀] 2027학년도 대학수학능력시험 당일 소음방지 협조 요청",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379595&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][기업탐방] 🎉제일기획 본사(~11.18), 샘표식품 오송연구소(~11/22 \"기업탐방\" _마감임박",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379593&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "(리마인더)[국제교류팀] 2027년 2학기 파견 해외 우수대학 학부·석사 연계 과정생 1차 모집(학석사)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379590&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "👀 이거 아직 안 한 사람? U-Chance 퀴즈대회 마감 임박!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379588&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "교섭 요구 사실 공고문(전국공공운수사회서비스노동조합)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379587&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "2026-2학기 AIMED 콜로키움 개최 안내(11.20.(금) 오전 11시 송재관 혁신학습실)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379586&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [캠리] 뱅크샐러드 금융 솔루션 전문가 채용연계형 인턴십 채용설명회(11/18)_당일 재공지",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379582&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[공유대학] TCAD DRAM 교육 참여 학생 모집 안내(~11/18)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379579&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[아주강좌] 제579회 강연 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379568&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[대한산업보건협회 한마음혈액원] 11/18(수) 교내 헌혈버스 방문 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379564&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)[중앙도서관] 📚정대건 작가 초청 북콘서트 안내 (11/25)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379559&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[언론3사] 제46대 총학생회 후보자 정책 공청회 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379558&article.offset=100&articleLimit=50",
+    "date": "2026-11-18",
+    "is_pinned": false
+  },
+  {
+    "title": "[재공지-미래자동차사업단] 2026-동계계절학기 국민대학교 차세대통신사업단 학점교류 신청안내(~11/20 13:00까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379555&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.17.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379552&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 제 23회 캡스톤디자인 경진대회 개최 안내 (⭐신청기간: 11/16~11/20)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379550&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "2027학년도 상반기 국외현장실습(글로벌인턴십) 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379541&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [캠리] 뱅크샐러드 금융 솔루션 전문가 채용연계형 인턴십 채용설명회(11/18)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379537&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[수학과/소학회 MiC 주관] 『제6회 산업수학프로그래밍 경진대회』 개최 안내(12.03.(목))",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379536&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026-2학기 학습법 컨설팅 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379518&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학](리마인드) 2027년도 해동과학문화재단 해동장학생 모집 공고 (~11월 24일 17시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379516&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[한국장학재단] 2026학년도 2학기 국가우수(이공계) 장학금 일시지원(한학기지원) 유형 선발 안내(~11/24, 16시)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379512&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[Remind][학생지원팀] 율곡관 혁신공유라운지 사용 불가 안내 [11.17.(화) 14:00 ~ 18:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379499&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 📢[분석 기업 공개] 26년 마지막 채용공고분석 특강! 이번엔 어떤 기업?✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379488&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "(Amazon/미국-시애틀, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379485&article.offset=100&articleLimit=50",
+    "date": "2026-11-17",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] ✈️항공사, 🛍️홈쇼핑 재직 중인 졸업생 선배와 함께하는 ✨선배만남의 날 (11월)✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379480&article.offset=100&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[교육혁신팀] (재공지)🎁 영화가 있는 인문학 카페 '제 6회 아주 씨네로그' 참여자 모집 🎁",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379479&article.offset=100&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "AUT 국제겨울학교 참가자 선발 결과 발표 (인문대학)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379478&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[재공지] [국제교류팀] [동계 3차] 2026 해외단기파견 프로그램 참가자 모집 (11/13~11/17)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379473&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "AUT 국제겨울학교 참가자 선발 결과 발표 (국제학부)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379472&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[다산학부대학교학팀] 율곡관 지하 1층 혁신공유라운지 사용 불가 안내_11.26.(목) 16:00~21:00",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379462&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "2026 대학혁신지원사업 학생참여 수기공모전 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379449&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥나만의 \"AI비서\"를 활용해서 능력 레벨업⬆️ 하자! <사회초년생 커리어케어> 프로그램 신청하세요!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379434&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379419&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부] 강의시간 운영 방식 변경 안내 (2027-1학기부터 적용)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379412&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[학생지원팀] 율곡관 혁신공유라운지 사용 불가 안내 [11.17.(화) 14:00 ~ 18:00]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379403&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학](리마인드 안내) 2027학년도 관정재단 장학생 선발 공고 (~11/18.(수)까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379398&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] ChatGPT / 캔바 / Gemini / 노션' 스킬업 릴레이 특강!(오늘 신청 마감)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379396&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379389&article.offset=150&articleLimit=50",
+    "date": "2026-11-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[총무팀] 2027학년도 대학수학능력시험 당일 소음방지 협조 요청",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379314&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [유학생] 🌏2026 서울 외국인 취업채용 박람회 참여자 모집🌏",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379310&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [캠리] 뱅크샐러드 금융 솔루션 전문가 채용연계형 인턴십 채용설명회(11/18)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379307&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 2026-동계방학 현장실습 운영일정 안내(★학생 지원신청 ~12.7.(월)까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379301&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎉\"AI 역량검사\" 실전 워크숍(w. 경기도일자리재단) - 취준 중이라면 꼭 참여해보세요!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379298&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학] 2026년 동계방학 대학생 봉사자 연계 KRA아동돌봄 지원사업 참여 대학생 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379292&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379291&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "💗포근포근 학생상담소에 상담 받으러 오세요🫧",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379290&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 📢자동차 진로직무 탐색 특강🚗 오늘 오후 4시! 맛있는 저녁식사와 함께 자동차 산업 이해도 UP!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379287&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[학사] 2027-1학기 재학생/휴학생 통합 전과 신청 안내 (11.16.~11.20.)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379285&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379271&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[교수학습개발센터] 혁신공유라운지 사용불가 안내 (11월 17일 화요일 09:00 ~ 12:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379270&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제교육센터] 제110회 TOPIK 단체접수 취소 및 개별접수 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379266&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] \"제1회 청년미래콘서트\"를 개최합니다! 가수 존박의 축하 공연과 김대호(방송인), 차홍(헤어 아티스트)의 멘토 라이브까지!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379262&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[불어권협력센터] 2026학년도 릴레이 세미나(3) 개최 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379259&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제학부] 율곡관 혁신공유라운지 사용 불가 안내 (2026.11.20.(금) 14:00~21:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379254&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 11월 2주차 이공계인력중개센터 채용 정보",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379247&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [캠리] 뱅크샐러드 금융 솔루션 전문가 채용연계형 인턴십 채용설명회(11/18)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379244&article.offset=150&articleLimit=50",
+    "date": "2026-11-13",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [마감임박]🧑‍💼현직자와 함께하는 직무특강 ✨커리어 프리뷰✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379240&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🍀아주대 취업 치트키 \"추천채용\" 활용하고 취업하자!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379239&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 😱\"AI 활용역량\" 취업 할 때 중요하다며? 근데... 어떻게 검증해? 궁금하다면 클릭👈",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379236&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차사업단] 2026학년도 동계계절학기 미래자동차 학점교류(인하대학교) 신청 안내(11/18(수) 15:00까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379227&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[시설팀] 혜강관 실험실 공사일정 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379224&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차사업단] 2026학년도 동계계절학기 미래자동차 학점교류(국민대학교) 신청 안내(11/13~11/19 15시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379220&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] [~11/15 마감] 2026-2학기 온라인 학습법 특강 신규 콘텐츠 개발자 모집 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379211&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379210&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)AI캡스톤디자인 공개 특강: 대통령직속 국가인공지능전략위원회 위원 하용호 \" AI시대 나의 전문성을 재설계 하는 법\" 참여 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379204&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[General Affairs Team] Accessible Sidewalks(Tactile Paving) Obstruction of Use and Damage Notice of enforcement and guid",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379201&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379200&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[총무팀] 개인형 이동장치(PM) 보도(점자블록) 이용 방해 행위 금지 요청",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379199&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[글로벌미래교육원] 2026년 겨을학기 평생교육과정 수강생 모집📌",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379196&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제교류팀] [동계 3차] 2026 해외단기파견 프로그램 참가자 모집 (11/13~11/17)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379194&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.12.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379183&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "(내일🔥)[메이커스페이스] 🛠️2026.11월 3D프린터 장비 기초교육 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379181&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "(EO STUDIO/미국-샌프란시스코, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379178&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "2027년 e수원뉴스 시민기자 모집 안내(~ 12/08까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379168&article.offset=150&articleLimit=50",
+    "date": "2026-11-12",
+    "is_pinned": false
+  },
+  {
+    "title": "[재공지]UW-Madison 물리학과(Physics), 경제학과(Economics), 산업공학과(IsYE) 학부• 해외석사 연계과정 설명회 안내 (2026.11.12 10:30~12:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379165&article.offset=150&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[교육혁신팀]🎁 영화가 있는 인문학 카페 '제 7회 아주 씨네로그' 참여자 모집 🎁",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379162&article.offset=150&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [캠리] 뱅크샐러드 금융 솔루션 전문가 채용연계형 인턴십 채용설명회(11/18)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379160&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.11.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379159&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[마중물 AAP.ai]🔥 2026 AJOU HYROX CLASS 참가자 모집! (선착순 30명) 🏋️‍♂️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379154&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지) [중앙도서관] 가을 대출 이벤트 「가을을 펴다」",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379139&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[아주강좌] 제578회 강연 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379135&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379134&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)[창업지원팀]2026 투자유치 데모데이 참가자 모집 안내 (~11.22(일) 24:00까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379132&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 📚정대건 작가 초청 북콘서트 안내 (11/25)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379127&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학] 한국고등교육재단 문우림 제6기 장학생 모집 공고",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379126&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "(당일공지) 🔥 \"나는 우리학과 [ ] 1️⃣\" 불꽃월에 나의 1️⃣을 남겨주세요!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379124&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[재공지][글로벌교양학부] 제109회 TOPIK 대비 특강(~11/11(수) 18시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379121&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[Remind] 2026학년도 2학기🍚천원의 아침밥🍚 '아침든든 아주' 안내 (2026.09.01 ~ )",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379114&article.offset=200&articleLimit=50",
+    "date": "2026-11-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][캠리] 파네시아(링크 반도체 개발) 채용설명회 및 상담회(11/11)_재공",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379109&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🧑‍💼대기업 현직자와 함께하는 현직자 직무특강 ✨커리어 프리뷰✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379107&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "2026년 제 2회 수원청년 '틈' 페스티벌 행사 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379105&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.10.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379104&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[창업지원단] 창업지원단 홈페이지 개편 및 회원 재가입 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379096&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[교외장학] 2027년도 해동과학문화재단 해동장학생 모집 공고 (~11월 24일 17시까지)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379091&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "(오늘!)2027학년도 상반기 국외현장실습(글로벌인턴십) 설명회) / 11.10.(화) 16:30~",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379088&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379084&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[대학일자리플러스센터] 청년 대상 취업사기 예방 및 교내 게시물 주의 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379076&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "🧪 ABC Lab : ABC 블록 실험실 🧪 수상작 발표",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379062&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026-2학기 학습법 특강 'ChatGPT/캔바/Gemini/노션' 스킬업 릴레이!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379054&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "(Apple/미국-뉴욕, 오늘 16시 마감) [앵커] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 신청 안내!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379050&article.offset=200&articleLimit=50",
+    "date": "2026-11-10",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][캠리] 파네시아(링크 반도체 개발) 채용설명회 및 상담회(11/11)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379044&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] TOEIC Speaking 30% 할인 접수 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379037&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 대학연합평가 Opic 할인 접수 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379036&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "ABC팔레트를 활용한 '2027-1학기 학생설계 마이크로전공' 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379024&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "⚽ 대학 축구의 전설, 그 다음 주인공은 바로 너! - 아주대학교 축구부 프런트 13기 신입 부원 모집 ⚽",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379015&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 11월 1주차 이공계인력중개센터 채용 정보",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=379012&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 11월 채용공고분석 특강 참여자 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378994&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] [브런치 특강]문과생 취업준비 전략 부터 인문/이공 자소서 작성법까지!(11/11~11/13)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378993&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "🔥 \"나는 우리학과 [  ] 1️⃣\" 불꽃월에 나의 1️⃣을 남겨주세요! (11/11 수)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378992&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.09.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378991&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[한국청소년재단] 사랑의 몰래산타 대작전 산타봉사단 참여 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378990&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "(리마인더)2027학년도 상반기 국외현장실습(글로벌인턴십) 설명회) / 11.10.(화) 16:30~",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378986&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[군산학협력센터-육군AX거점(판교)] 2027 국방 피지컬 AI연구과제 공모[~11.22(일)18:00 마감]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378983&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "The Ajou Universe Vol. 58",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378982&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][기업탐방] 🎉제일기획 본사, 샘표식품 오송연구소 \"기업탐방\" 가자!🏃‍♀️🏃‍♀️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378980&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 📢 [신청시작] 2026 NCS 반도체 전공정 기초과정 안내 (26년 마지막 기초과정)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378979&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "(마감) [중앙도서관] 중앙도서관에서 만나는 힐링명상 / 세션3. MIND RESET",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378972&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[아르바이트] 11월 14일(토) ~ 11월 15일(일) 제583회 토익 정기시험",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378969&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378966&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[기획팀] 아주대학교 학칙 및 규정류 개정 공포(2026-제8차 교무회의, 제109차 대학평의원회)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378965&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 2026-2학기 학습법 컨설팅 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378964&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "제109회 한국어능력시험(TOPIK) 시행에 따른 성호관 출입 제한 안내(11.14~11.15)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378962&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🔥[추천채용 합격 토크쇼] 전자공학과 선배가 전하는 반도체 디자인하우스 합격 스토리",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378959&article.offset=200&articleLimit=50",
+    "date": "2026-11-09",
+    "is_pinned": false
+  },
+  {
+    "title": "[공과대학] 아주대학교 건축학 교육 프로그램 오픈하우스 안내 [건축학과]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378950&article.offset=200&articleLimit=50",
+    "date": "2026-11-08",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터][캠리] 파네시아(링크 반도체 개발) 채용설명회 및 상담회(11/11)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378946&article.offset=200&articleLimit=50",
+    "date": "2026-11-08",
+    "is_pinned": false
+  },
+  {
+    "title": "[국제교류팀] UW-Madison 물리학과(Physics), 경제학과(Economics), 산업공학과(IsYE) 학부• 해외석사 연계과정 설명회 안내 (2026.11.12 10:30~12:00)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378920&article.offset=200&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터]",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378914&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] 2026-동계방학 현장실습 운영일정 안내(★학생 지원신청 10.30.(금)~)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378906&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🧑‍💼대기업 현직자와 함께하는 올해 마지막 직무특강 ✨커리어 프리뷰✨",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378897&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "풀브라이트 미국 유학·연구 장학금 설명회 (11월 24일 화요일 오후 4시)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378896&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[학부/학사과정] (26.11.06.) 2026-동계 계절학기 국내대학 학점교류 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378882&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[앵커] AJOU ANCHORE chap.17",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378869&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"피지컬 AI 기술 창업 사례\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378857&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "2026학년도 2학기 국가고시장학, 국가자격장학 2차 신청_11.23.(월)까지",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378855&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[미래자동차 Skill-UP 특강] \"대한민국 피지컬AI 상용화의 미래\" 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378852&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "2027 상반기 Imec 글로벌 인턴십 연수생 모집",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378848&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎉제일기획 본사, 샘표식품 \"기업탐방\" 가자!🏃‍♀️🏃‍♀️",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378843&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "📢AI부트캠프 동계 프로그램 모집안내📢",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378829&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "(재공지)[[창업지원팀]투자유치 교육도 받고 AI 구독료도 지원받고! 일석이조의 기회를 놓치지 마세요!",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378819&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[일자리+센터] 🎉오늘 마지막! 🎁선물 다 풉니다! \"곳곳상담\" 율곡관 앞에서 만나요",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378804&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
+    "title": "[당일공지] ⚽ [11. 6.(금) 오후 3시] 아주대 vs 전주대｜U리그 왕중왕전 32강 홈경기 ⚽",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378788&article.offset=250&articleLimit=50",
+    "date": "2026-11-06",
+    "is_pinned": false
+  },
+  {
     "title": "[데이터보안]2026 AJOU-ASU pwn.college 간 교류 프로그램(해외연수) 대상자 모집 안내(~11.12.(목)오후2까지)",
     "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378765&article.offset=0&articleLimit=50",
     "date": "2026-11-05",
