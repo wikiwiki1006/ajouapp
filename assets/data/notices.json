@@ -1,5 +1,11 @@
 [
   {
+    "title": "[학사] 2027-1학기 휴학/복학 신청 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380896&article.offset=0&articleLimit=50",
+    "date": "2026-12-11",
+    "is_pinned": true
+  },
+  {
     "title": "[필독] 2027학년도 1학기 국가장학금 1차 신청안내 (~ 27. 1. 7. 18시까지)",
     "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380763&article.offset=0&articleLimit=50",
     "date": "2026-12-08",
@@ -54,10 +60,16 @@
     "is_pinned": true
   },
   {
-    "title": "[학사] 2026-2학기 휴학/복학 신청 안내 (07.28. 수정)",
-    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=370302&article.offset=0&articleLimit=50",
-    "date": "2026-06-15",
-    "is_pinned": true
+    "title": "[봉사활동] 2027 경기수원국제하프마라톤 행사지원 봉사자 모집(~01/29)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380900&article.offset=0&articleLimit=50",
+    "date": "2026-12-11",
+    "is_pinned": false
+  },
+  {
+    "title": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380883&article.offset=0&articleLimit=50",
+    "date": "2026-12-11",
+    "is_pinned": false
   },
   {
     "title": "[일자리+센터] 🔥3일 만에 자기소개서 완성하고 면접까지 끝내는 '올인원' 캠프",
