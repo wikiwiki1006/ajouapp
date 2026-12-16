@@ -1,5 +1,11 @@
 [
   {
+    "title": "[학부] 2027-1학기 시간제등록생 신청 기간 안내(01.04.~01.11.)",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381105&article.offset=0&articleLimit=50",
+    "date": "2026-12-16",
+    "is_pinned": true
+  },
+  {
     "title": "[학사] 2027-1학기 휴학/복학 신청 안내",
     "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380896&article.offset=0&articleLimit=50",
     "date": "2026-12-11",
@@ -58,6 +64,18 @@
     "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=373746&article.offset=0&articleLimit=50",
     "date": "2026-08-14",
     "is_pinned": true
+  },
+  {
+    "title": "[일자리+센터] 🔔12/21(월) 오전 10시부터 신청 가능! <AI를 활용한 반도체 공정 분석 경진대회>",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381117&article.offset=0&articleLimit=50",
+    "date": "2026-12-16",
+    "is_pinned": false
+  },
+  {
+    "title": "[중앙도서관] 2027 새해 목표 달성「책크인(Check-in) 챌린지」행사 참여 안내",
+    "link": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115&article.offset=0&articleLimit=50",
+    "date": "2026-12-16",
+    "is_pinned": false
   },
   {
     "title": "[대학혁신] 2026 교육혁신 연합 컨퍼런스 개최 안내",
